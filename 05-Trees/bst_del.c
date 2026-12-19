@@ -47,6 +47,7 @@ struct node *deleteNode(struct node *root, int key)
             return temp;
         }
 
+        
         // Case 2: Only left child
         else if (root->right == NULL)
         {
